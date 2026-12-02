@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jinbang Guo’s portfolio in embodied AI, bimanual dexterity, and robot safety. Co-author of Dexora (ICRA 2026) and LIBERO-Safety (ECCV 2026).">
+  <meta name="theme-color" content="#f6f5ee">
+  <title>Jinbang Guo | Embodied AI &amp; Robotics</title>
+  <link rel="alternate" hreflang="zh-CN" href="../">
+  <link rel="icon" href="../assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="frame header-row">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">JG</span>
+        <span>Jinbang Guo</span>
+      </a>
+      <nav aria-label="Site navigation">
+        <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+      </nav>
+      <a class="language" href="../" lang="zh-CN" hreflang="zh-CN">中文 <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main" class="frame" tabindex="-1">
+    <section class="intro" aria-labelledby="name">
+      <div class="intro-copy">
+        <p class="discipline">Embodied AI / Robotics</p>
+        <h1 id="name">Jinbang Guo</h1>
+        <p class="other-name" lang="zh-CN">郭金榜</p>
+        <p class="intro-text">I work on projects at the Beijing Academy of Artificial Intelligence (BAAI) as a contractor. My interests include bimanual dexterity, vision–language–action models, and robot safety evaluation.</p>
+        <div class="actions">
+          <a class="button primary" href="#research">View research <span aria-hidden="true">↓</span></a>
+          <a class="button secondary" href="mailto:1121167869@qq.com">Email me <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="portrait-frame">
+        <img src="../assets/jinbang-guo.webp" width="800" height="840" alt="Portrait of Jinbang Guo" fetchpriority="high">
+      </div>
+    </section>
+
+    <section id="research" class="section" aria-labelledby="research-title">
+      <h2 id="research-title">Selected research</h2>
+      <article class="research-card">
+        <div class="research-copy">
+          <p class="venue">ICRA 2026 · Co-author</p>
+          <h3 lang="en">
+            Dexora
+            <span class="research-subtitle">Open-source VLA for High-DoF Bimanual Dexterity</span>
+          </h3>
+          <p>An open-source vision–language–action system for high-DoF bimanual manipulation. The project collects demonstrations with hybrid teleoperation and uses data quality to guide policy training.</p>
+          <div class="resources" role="group" aria-label="Dexora research resources">
+            <a href="https://arxiv.org/abs/2605.18722">Paper <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/dexoravla/Dexora">Code <span aria-hidden="true">↗</span></a>
+            <a href="https://dexoravla.github.io/">Project site <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <dl class="research-metrics">
+          <div>
+            <dt>Bimanual platform</dt>
+            <dd>36<span> DoF</span></dd>
+          </div>
+          <div>
+            <dt>Simulated trajectories</dt>
+            <dd>100<span>K</span></dd>
+          </div>
+        </dl>
+      </article>
+    <article class="research-card safety-card">
+      <div class="research-copy">
+        <p class="venue">ECCV 2026 · Co-author</p>
+        <h3 lang="en">
+          LIBERO-Safety
+          <span class="research-subtitle">A Comprehensive Benchmark for Physical and Semantic Safety in Vision-Language-Action Models</span>
+        </h3>
+        <p>A safety benchmark for vision–language–action models that evaluates physical safety during execution and semantic safety through the ability to identify and refuse unsafe instructions.</p>
+        <div class="resources" role="group" aria-label="LIBERO-Safety research resources">
+          <a href="https://arxiv.org/abs/2606.23686">Paper <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/LIBERO-SAFETY/LIBERO-Safety">Code <span aria-hidden="true">↗</span></a>
+          <a href="https://libero-safety.github.io/">Project site <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <dl class="research-metrics">
+        <div>
+          <dt>Collision-free demonstrations</dt>
+          <dd>19,664</dd>
+        </div>
+        <div>
+          <dt>Difficulty levels</dt>
+          <dd>3</dd>
+        </div>
+      </dl>
+    </article>
+    </section>
+
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <h2 id="projects-title">Engineering projects</h2>
+      <ul class="project-grid" role="list">
+        <li class="project">
+          <p class="project-meta">Apr–Sep 2024 · Project lead</p>
+          <h3>Autonomous navigation and grasping</h3>
+          <p class="project-context">RAICOM Robot Developer Competition</p>
+          <p>Tuned ROS navigation and path planning in Python so a Spark robot could autonomously reach a work zone and grasp objects. Improved the arm driver and firmware workflow, cutting the grasping step from about 20 seconds to 5.</p>
+        </li>
+        <li class="project">
+          <p class="project-meta">Aug–Oct 2024 · Team lead</p>
+          <h3>Robot calligraphy</h3>
+          <p class="project-context">North China Five-Province Robot Calligraphy Competition</p>
+          <p>Cleaned trajectory coordinates in Python and converted PLT files for Dobot. Designed pen-up and pen-down logic for smoother brush strokes.</p>
+        </li>
+        <li class="project">
+          <p class="project-meta">Mar 2023 · Team lead</p>
+          <h3>Robotic parcel sorting</h3>
+          <p class="project-context">Siemens Hackathon</p>
+          <p>Built and integrated a sorting system in 24 hours. A multithreaded Python TCP service coordinated arm state and sorting tasks.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="about" class="section" aria-labelledby="about-title">
+      <h2 id="about-title">About me</h2>
+      <div class="about-grid">
+        <article>
+          <h3>Education</h3>
+          <p class="about-name">Baoding University</p>
+          <p>Robotics Engineering · School of Artificial Intelligence<br>2022–2026</p>
+        </article>
+        <article>
+          <h3>Leadership</h3>
+          <p class="about-name">AI Pioneer Club</p>
+          <p class="club-role">President · Starting October 2024</p>
+          <p>Led annual planning, industry exchanges, and member training. The club earned 10+ national awards and 50+ provincial awards.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="frame footer-row">
+      <div>
+        <h2>Get in touch</h2>
+        <p>I welcome conversations about embodied AI, robot manipulation, and engineering projects.</p>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:1121167869@qq.com">1121167869@qq.com</a>
+        <a href="https://github.com/xiaobei13373">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

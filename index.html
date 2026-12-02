@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="郭金榜的个人作品集，关注具身智能、双臂灵巧操作与机器人安全评测。合著 Dexora（ICRA 2026）和 LIBERO-Safety（ECCV 2026）。">
+  <meta name="theme-color" content="#f6f5ee">
+  <title>郭金榜 | 具身智能与机器人</title>
+  <link rel="alternate" hreflang="en" href="./en/">
+  <link rel="icon" href="./assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="./assets/styles.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">跳至主要内容</a>
+  <header class="site-header">
+    <div class="frame header-row">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">JG</span>
+        <span>郭金榜</span>
+      </a>
+      <nav aria-label="站点导航">
+        <a href="#research">研究</a>
+        <a href="#projects">工程项目</a>
+        <a href="#about">关于我</a>
+      </nav>
+      <a class="language" href="./en/" lang="en" hreflang="en">English <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main" class="frame" tabindex="-1">
+    <section class="intro" aria-labelledby="name">
+      <div class="intro-copy">
+        <p class="discipline">具身智能 / 机器人</p>
+        <h1 id="name">郭金榜</h1>
+        <p class="other-name" lang="en">Jinbang Guo</p>
+        <p class="intro-text">我目前以外包身份在北京智源人工智能研究院参与项目，关注双臂灵巧操作、视觉–语言–动作模型与机器人安全评测。</p>
+        <div class="actions">
+          <a class="button primary" href="#research">查看论文与项目 <span aria-hidden="true">↓</span></a>
+          <a class="button secondary" href="mailto:1121167869@qq.com">邮件联系 <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="portrait-frame">
+        <img src="./assets/jinbang-guo.webp" width="800" height="840" alt="郭金榜的肖像" fetchpriority="high">
+      </div>
+    </section>
+
+    <section id="research" class="section" aria-labelledby="research-title">
+      <h2 id="research-title">代表研究</h2>
+      <article class="research-card">
+        <div class="research-copy">
+          <p class="venue">ICRA 2026 · 合著</p>
+          <h3 lang="en">
+            Dexora
+            <span class="research-subtitle">Open-source VLA for High-DoF Bimanual Dexterity</span>
+          </h3>
+          <p>面向双臂双手高自由度操作的开源视觉–语言–动作系统。项目通过混合遥操作采集示教数据，并利用数据质量来指导策略训练。</p>
+          <div class="resources" role="group" aria-label="Dexora 研究资源">
+            <a href="https://arxiv.org/abs/2605.18722">论文 <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/dexoravla/Dexora">代码 <span aria-hidden="true">↗</span></a>
+            <a href="https://dexoravla.github.io/">项目主页 <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <dl class="research-metrics">
+          <div>
+            <dt>双臂双手平台</dt>
+            <dd>36<span> DoF</span></dd>
+          </div>
+          <div>
+            <dt>仿真示教轨迹</dt>
+            <dd>100<span>K</span></dd>
+          </div>
+        </dl>
+      </article>
+    <article class="research-card safety-card">
+      <div class="research-copy">
+        <p class="venue">ECCV 2026 · 合著</p>
+        <h3 lang="en">
+          LIBERO-Safety
+          <span class="research-subtitle">A Comprehensive Benchmark for Physical and Semantic Safety in Vision-Language-Action Models</span>
+        </h3>
+        <p>面向视觉–语言–动作模型的安全评测基准，覆盖机器人执行时的物理安全，以及模型能否识别和拒绝不安全指令的语义安全。</p>
+        <div class="resources" role="group" aria-label="LIBERO-Safety 研究资源">
+          <a href="https://arxiv.org/abs/2606.23686">论文 <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/LIBERO-SAFETY/LIBERO-Safety">代码 <span aria-hidden="true">↗</span></a>
+          <a href="https://libero-safety.github.io/">项目主页 <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <dl class="research-metrics">
+        <div>
+          <dt>无碰撞示教轨迹</dt>
+          <dd>19,664</dd>
+        </div>
+        <div>
+          <dt>评测难度等级</dt>
+          <dd>3</dd>
+        </div>
+      </dl>
+    </article>
+    </section>
+
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <h2 id="projects-title">工程项目</h2>
+      <ul class="project-grid" role="list">
+        <li class="project">
+          <p class="project-meta">2024.04–09 · 项目负责人</p>
+          <h3>自主导航与抓取</h3>
+          <p class="project-context">睿抗机器人开发者大赛</p>
+          <p>基于 ROS 和 Python 调优 Spark 机器人的导航与路径规划，使其能自主到达工作区执行抓取。改进机械臂驱动及固件流程，抓取步骤由约 20 秒缩短至约 5 秒。</p>
+        </li>
+        <li class="project">
+          <p class="project-meta">2024.08–10 · 队长</p>
+          <h3>机器人书法</h3>
+          <p class="project-context">华北五省机器人书画赛</p>
+          <p>用 Python 清洗轨迹坐标并将 PLT 转换为 Dobot 可用的格式。设计提落笔逻辑，改善毛笔书写的连贯性。</p>
+        </li>
+        <li class="project">
+          <p class="project-meta">2023.03 · 队长</p>
+          <h3>物流分拣机器人</h3>
+          <p class="project-context">西门子黑客马拉松</p>
+          <p>24 小时内完成系统搭建和联调，通过 Python TCP 服务与多线程协调机械臂状态和分拣任务。</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="about" class="section" aria-labelledby="about-title">
+      <h2 id="about-title">关于我</h2>
+      <div class="about-grid">
+        <article>
+          <h3>教育背景</h3>
+          <p class="about-name">保定学院</p>
+          <p>人工智能学院 · 机器人工程本科<br>2022–2026</p>
+        </article>
+        <article>
+          <h3>团队经历</h3>
+          <p class="about-name">AI 先锋俱乐部</p>
+          <p class="club-role">主席 · 2024 年 10 月起</p>
+          <p>负责年度规划、企业技术交流与成员培训。俱乐部累计获得国家级奖项 10 余项、省级奖项 50 余项。</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="frame footer-row">
+      <div>
+        <h2>联系</h2>
+        <p>欢迎交流具身智能、机器人操作和工程项目。</p>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:1121167869@qq.com">1121167869@qq.com</a>
+        <a href="https://github.com/xiaobei13373">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

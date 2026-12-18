@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="郭金榜的个人作品集，关注具身智能、双臂灵巧操作与机器人安全评测。合著 Dexora（ICRA 2026）和 LIBERO-Safety（ECCV 2026）。">
+  <meta name="description" content="郭金榜的个人主页，北京智源人工智能研究院（BAAI）具身智能研究员，关注仿真到真机部署、数据闭环、自适应具身规划、双臂灵巧操作与机器人安全评测。合著 CausGround（ICLR 2027）、LIBERO-Safety（ECCV 2026）和 Dexora（ICRA 2026）。">
   <meta name="theme-color" content="#f6f5ee">
   <title>郭金榜 | 具身智能与机器人</title>
   <link rel="alternate" hreflang="en" href="./en/">
@@ -33,9 +33,10 @@
         <p class="discipline">具身智能 / 机器人</p>
         <h1 id="name">郭金榜</h1>
         <p class="other-name" lang="en">Jinbang Guo</p>
-        <p class="intro-text">我目前以外包身份在北京智源人工智能研究院参与项目，关注双臂灵巧操作、视觉–语言–动作模型与机器人安全评测。</p>
+        <p class="intro-text">北京智源人工智能研究院（BAAI）具身智能研究员，保定学院机器人工程工学学士。聚焦仿真到真机部署、数据闭环、自适应具身规划与双臂灵巧操作，熟悉 Linux、Python、C/C++、ROS 与 NVIDIA Isaac Sim，并在 Unitree G1、AgileX ALOHA 与 MMK 等平台开展 VLA/VLM 模型微调与部署。</p>
         <div class="actions">
           <a class="button primary" href="#research">查看论文与项目 <span aria-hidden="true">↓</span></a>
+          <a class="button secondary" href="https://openreview.net/profile?id=~Jinbang_Guo2">OpenReview <span aria-hidden="true">↗</span></a>
           <a class="button secondary" href="mailto:1121167869@qq.com">邮件联系 <span aria-hidden="true">↗</span></a>
         </div>
       </div>
@@ -48,7 +49,56 @@
       <h2 id="research-title">代表研究</h2>
       <article class="research-card">
         <div class="research-copy">
-          <p class="venue">ICRA 2026 · 合著</p>
+          <p class="venue">ICLR 2027 · 合著（第 3 作者）</p>
+          <h3 lang="en">
+            CausGround
+            <span class="research-subtitle">Causal Interaction Grounding for Adaptive Embodied Planning</span>
+          </h3>
+          <p>面向自适应具身规划的非参数因果交互接地框架，将交互经验提炼为显式的动作前提与效果表示，使冻结的多模态大模型无需更新参数即可完成因果规划，并在多个仿真基准与真机操作任务中验证有效。</p>
+          <div class="resources" role="group" aria-label="CausGround 研究资源">
+            <a href="https://openreview.net/forum?id=EZIiWzX6tO">OpenReview <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <dl class="research-metrics">
+          <div>
+            <dt>仿真与真机评测</dt>
+            <dd>3<span> + Real</span></dd>
+          </div>
+          <div>
+            <dt>模型参数更新</dt>
+            <dd>0</dd>
+          </div>
+        </dl>
+      </article>
+      <article class="research-card safety-card">
+        <div class="research-copy">
+          <p class="venue">ECCV 2026 Poster · 合著（第 5 作者）</p>
+          <h3 lang="en">
+            LIBERO-Safety
+            <span class="research-subtitle">A Comprehensive Benchmark for Physical and Semantic Safety in Vision-Language-Action Models</span>
+          </h3>
+          <p>面向视觉–语言–动作模型的安全评测基准，覆盖机器人执行时的物理安全，以及模型能否识别和拒绝不安全指令的语义安全。</p>
+          <div class="resources" role="group" aria-label="LIBERO-Safety 研究资源">
+            <a href="https://arxiv.org/abs/2606.23686">论文 <span aria-hidden="true">↗</span></a>
+            <a href="https://openreview.net/forum?id=d7BSN2SO1P">OpenReview <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/LIBERO-SAFETY/LIBERO-Safety">代码 <span aria-hidden="true">↗</span></a>
+            <a href="https://libero-safety.github.io/">项目主页 <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <dl class="research-metrics">
+          <div>
+            <dt>无碰撞示教轨迹</dt>
+            <dd>19,664</dd>
+          </div>
+          <div>
+            <dt>评测难度等级</dt>
+            <dd>3</dd>
+          </div>
+        </dl>
+      </article>
+      <article class="research-card safety-card">
+        <div class="research-copy">
+          <p class="venue">ICRA 2026 · 合著（第 8 作者）</p>
           <h3 lang="en">
             Dexora
             <span class="research-subtitle">Open-source VLA for High-DoF Bimanual Dexterity</span>
@@ -57,6 +107,7 @@
           <div class="resources" role="group" aria-label="Dexora 研究资源">
             <a href="https://arxiv.org/abs/2605.18722">论文 <span aria-hidden="true">↗</span></a>
             <a href="https://github.com/dexoravla/Dexora">代码 <span aria-hidden="true">↗</span></a>
+            <a href="https://huggingface.co/datasets/Dexora/Dexora_Real-World_Dataset">数据集 <span aria-hidden="true">↗</span></a>
             <a href="https://dexoravla.github.io/">项目主页 <span aria-hidden="true">↗</span></a>
           </div>
         </div>
@@ -71,31 +122,6 @@
           </div>
         </dl>
       </article>
-    <article class="research-card safety-card">
-      <div class="research-copy">
-        <p class="venue">ECCV 2026 · 合著</p>
-        <h3 lang="en">
-          LIBERO-Safety
-          <span class="research-subtitle">A Comprehensive Benchmark for Physical and Semantic Safety in Vision-Language-Action Models</span>
-        </h3>
-        <p>面向视觉–语言–动作模型的安全评测基准，覆盖机器人执行时的物理安全，以及模型能否识别和拒绝不安全指令的语义安全。</p>
-        <div class="resources" role="group" aria-label="LIBERO-Safety 研究资源">
-          <a href="https://arxiv.org/abs/2606.23686">论文 <span aria-hidden="true">↗</span></a>
-          <a href="https://github.com/LIBERO-SAFETY/LIBERO-Safety">代码 <span aria-hidden="true">↗</span></a>
-          <a href="https://libero-safety.github.io/">项目主页 <span aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-      <dl class="research-metrics">
-        <div>
-          <dt>无碰撞示教轨迹</dt>
-          <dd>19,664</dd>
-        </div>
-        <div>
-          <dt>评测难度等级</dt>
-          <dd>3</dd>
-        </div>
-      </dl>
-    </article>
     </section>
 
     <section id="projects" class="section" aria-labelledby="projects-title">
@@ -104,13 +130,13 @@
         <li class="project">
           <p class="project-meta">2024.04–09 · 项目负责人</p>
           <h3>自主导航与抓取</h3>
-          <p class="project-context">睿抗机器人开发者大赛</p>
+          <p class="project-context">睿抗机器人开发者大赛 · 北方七省赛第 1 名 / 全国总决赛第 3 名</p>
           <p>基于 ROS 和 Python 调优 Spark 机器人的导航与路径规划，使其能自主到达工作区执行抓取。改进机械臂驱动及固件流程，抓取步骤由约 20 秒缩短至约 5 秒。</p>
         </li>
         <li class="project">
           <p class="project-meta">2024.08–10 · 队长</p>
           <h3>机器人书法</h3>
-          <p class="project-context">华北五省机器人书画赛</p>
+          <p class="project-context">华北五省机器人书画赛 · 国赛三等奖</p>
           <p>用 Python 清洗轨迹坐标并将 PLT 转换为 Dobot 可用的格式。设计提落笔逻辑，改善毛笔书写的连贯性。</p>
         </li>
         <li class="project">
@@ -126,9 +152,22 @@
       <h2 id="about-title">关于我</h2>
       <div class="about-grid">
         <article>
+          <h3>研究与工程经历</h3>
+          <p class="about-name">北京智源人工智能研究院 (BAAI)</p>
+          <p class="club-role">具身智能研究员 · 2026–至今</p>
+          <p>开展具身因果规划、双臂灵巧操作与真机数据闭环研究；此前曾于光轮智能科技（北京）任实习工程师（2025.06–2026），负责 NVIDIA Isaac Sim 仿真、真机数据治理及 GR00T / OpenPi / Qwen2.5-VL 模型部署。</p>
+        </article>
+        <article>
           <h3>教育背景</h3>
           <p class="about-name">保定学院</p>
-          <p>人工智能学院 · 机器人工程本科<br>2022–2026</p>
+          <p class="club-role">人工智能学院 · 机器人工程（工学学士）</p>
+          <p>2022–2026。系统掌握 Linux、Python、C/C++、ROS、深度学习与机器人运动规划。</p>
+        </article>
+        <article>
+          <h3>学术服务与投稿</h3>
+          <p class="about-name">CVPR 2027 审稿人</p>
+          <p class="club-role">Reviewer · OpenReview</p>
+          <p>除已录用的 ICLR 2027、ECCV 2026、ICRA 2026 论文外，另有多项具身智能研究工作在投于 RSS 2027 与 CVPR 2027。</p>
         </article>
         <article>
           <h3>团队经历</h3>
@@ -148,6 +187,7 @@
       </div>
       <div class="footer-links">
         <a href="mailto:1121167869@qq.com">1121167869@qq.com</a>
+        <a href="https://openreview.net/profile?id=~Jinbang_Guo2">OpenReview <span aria-hidden="true">↗</span></a>
         <a href="https://github.com/xiaobei13373">GitHub <span aria-hidden="true">↗</span></a>
       </div>
     </div>

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Jinbang Guo’s portfolio in embodied AI, bimanual dexterity, and robot safety. Co-author of Dexora (ICRA 2026) and LIBERO-Safety (ECCV 2026).">
+  <meta name="description" content="Jinbang Guo, Embodied AI Researcher at BAAI. Working on sim-to-real robot deployment, closed-loop data pipelines, adaptive embodied planning, and dexterous manipulation. Co-author of CausGround (ICLR 2027), LIBERO-Safety (ECCV 2026), and Dexora (ICRA 2026).">
   <meta name="theme-color" content="#f6f5ee">
   <title>Jinbang Guo | Embodied AI &amp; Robotics</title>
   <link rel="alternate" hreflang="zh-CN" href="../">
@@ -33,9 +33,10 @@
         <p class="discipline">Embodied AI / Robotics</p>
         <h1 id="name">Jinbang Guo</h1>
         <p class="other-name" lang="zh-CN">郭金榜</p>
-        <p class="intro-text">I work on projects at the Beijing Academy of Artificial Intelligence (BAAI) as a contractor. My interests include bimanual dexterity, vision–language–action models, and robot safety evaluation.</p>
+        <p class="intro-text">Embodied AI Researcher at the Beijing Academy of Artificial Intelligence (BAAI), holding a B.Eng. in Robotics Engineering from Baoding University. My research and engineering work spans sim-to-real robot deployment, closed-loop data pipelines, adaptive embodied planning, and dexterous manipulation, fine-tuning and deploying VLA/VLM models (GR00T, OpenPi, Qwen2.5-VL) across Unitree G1, AgileX ALOHA, and MMK.</p>
         <div class="actions">
           <a class="button primary" href="#research">View research <span aria-hidden="true">↓</span></a>
+          <a class="button secondary" href="https://openreview.net/profile?id=~Jinbang_Guo2">OpenReview <span aria-hidden="true">↗</span></a>
           <a class="button secondary" href="mailto:1121167869@qq.com">Email me <span aria-hidden="true">↗</span></a>
         </div>
       </div>
@@ -48,7 +49,56 @@
       <h2 id="research-title">Selected research</h2>
       <article class="research-card">
         <div class="research-copy">
-          <p class="venue">ICRA 2026 · Co-author</p>
+          <p class="venue">ICLR 2027 · Co-author (3rd)</p>
+          <h3 lang="en">
+            CausGround
+            <span class="research-subtitle">Causal Interaction Grounding for Adaptive Embodied Planning</span>
+          </h3>
+          <p>A non-parametric causal interaction grounding framework that distills interaction experience into explicit action preconditions and effects, enabling frozen MLLMs to perform causal planning without parameter updates across simulation benchmarks and real-world manipulation.</p>
+          <div class="resources" role="group" aria-label="CausGround research resources">
+            <a href="https://openreview.net/forum?id=EZIiWzX6tO">OpenReview <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <dl class="research-metrics">
+          <div>
+            <dt>Benchmarks &amp; real robot</dt>
+            <dd>3<span> + Real</span></dd>
+          </div>
+          <div>
+            <dt>Parameter updates</dt>
+            <dd>0</dd>
+          </div>
+        </dl>
+      </article>
+      <article class="research-card safety-card">
+        <div class="research-copy">
+          <p class="venue">ECCV 2026 Poster · Co-author (5th)</p>
+          <h3 lang="en">
+            LIBERO-Safety
+            <span class="research-subtitle">A Comprehensive Benchmark for Physical and Semantic Safety in Vision-Language-Action Models</span>
+          </h3>
+          <p>A safety benchmark for vision–language–action models that evaluates physical safety during execution and semantic safety through the ability to identify and refuse unsafe instructions.</p>
+          <div class="resources" role="group" aria-label="LIBERO-Safety research resources">
+            <a href="https://arxiv.org/abs/2606.23686">Paper <span aria-hidden="true">↗</span></a>
+            <a href="https://openreview.net/forum?id=d7BSN2SO1P">OpenReview <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/LIBERO-SAFETY/LIBERO-Safety">Code <span aria-hidden="true">↗</span></a>
+            <a href="https://libero-safety.github.io/">Project site <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <dl class="research-metrics">
+          <div>
+            <dt>Collision-free demonstrations</dt>
+            <dd>19,664</dd>
+          </div>
+          <div>
+            <dt>Difficulty levels</dt>
+            <dd>3</dd>
+          </div>
+        </dl>
+      </article>
+      <article class="research-card safety-card">
+        <div class="research-copy">
+          <p class="venue">ICRA 2026 · Co-author (8th)</p>
           <h3 lang="en">
             Dexora
             <span class="research-subtitle">Open-source VLA for High-DoF Bimanual Dexterity</span>
@@ -57,6 +107,7 @@
           <div class="resources" role="group" aria-label="Dexora research resources">
             <a href="https://arxiv.org/abs/2605.18722">Paper <span aria-hidden="true">↗</span></a>
             <a href="https://github.com/dexoravla/Dexora">Code <span aria-hidden="true">↗</span></a>
+            <a href="https://huggingface.co/datasets/Dexora/Dexora_Real-World_Dataset">Dataset <span aria-hidden="true">↗</span></a>
             <a href="https://dexoravla.github.io/">Project site <span aria-hidden="true">↗</span></a>
           </div>
         </div>
@@ -71,31 +122,6 @@
           </div>
         </dl>
       </article>
-    <article class="research-card safety-card">
-      <div class="research-copy">
-        <p class="venue">ECCV 2026 · Co-author</p>
-        <h3 lang="en">
-          LIBERO-Safety
-          <span class="research-subtitle">A Comprehensive Benchmark for Physical and Semantic Safety in Vision-Language-Action Models</span>
-        </h3>
-        <p>A safety benchmark for vision–language–action models that evaluates physical safety during execution and semantic safety through the ability to identify and refuse unsafe instructions.</p>
-        <div class="resources" role="group" aria-label="LIBERO-Safety research resources">
-          <a href="https://arxiv.org/abs/2606.23686">Paper <span aria-hidden="true">↗</span></a>
-          <a href="https://github.com/LIBERO-SAFETY/LIBERO-Safety">Code <span aria-hidden="true">↗</span></a>
-          <a href="https://libero-safety.github.io/">Project site <span aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-      <dl class="research-metrics">
-        <div>
-          <dt>Collision-free demonstrations</dt>
-          <dd>19,664</dd>
-        </div>
-        <div>
-          <dt>Difficulty levels</dt>
-          <dd>3</dd>
-        </div>
-      </dl>
-    </article>
     </section>
 
     <section id="projects" class="section" aria-labelledby="projects-title">
@@ -104,13 +130,13 @@
         <li class="project">
           <p class="project-meta">Apr–Sep 2024 · Project lead</p>
           <h3>Autonomous navigation and grasping</h3>
-          <p class="project-context">RAICOM Robot Developer Competition</p>
+          <p class="project-context">RAICOM Robot Developer Competition · 1st Regional, 3rd National</p>
           <p>Tuned ROS navigation and path planning in Python so a Spark robot could autonomously reach a work zone and grasp objects. Improved the arm driver and firmware workflow, cutting the grasping step from about 20 seconds to 5.</p>
         </li>
         <li class="project">
           <p class="project-meta">Aug–Oct 2024 · Team lead</p>
           <h3>Robot calligraphy</h3>
-          <p class="project-context">North China Five-Province Robot Calligraphy Competition</p>
+          <p class="project-context">North China Five-Province Robot Calligraphy Competition · 3rd National</p>
           <p>Cleaned trajectory coordinates in Python and converted PLT files for Dobot. Designed pen-up and pen-down logic for smoother brush strokes.</p>
         </li>
         <li class="project">
@@ -126,9 +152,22 @@
       <h2 id="about-title">About me</h2>
       <div class="about-grid">
         <article>
+          <h3>Experience</h3>
+          <p class="about-name">Beijing Academy of Artificial Intelligence (BAAI)</p>
+          <p class="club-role">Embodied AI Researcher · 2026–Present</p>
+          <p>Researching embodied causal planning, dexterous manipulation, and closed-loop robot data pipelines. Previously an Engineering Intern at Lightwheel AI (Jun 2025–2026), working on NVIDIA Isaac Sim, real-world data curation, and GR00T / OpenPi / Qwen2.5-VL deployment.</p>
+        </article>
+        <article>
           <h3>Education</h3>
           <p class="about-name">Baoding University</p>
-          <p>Robotics Engineering · School of Artificial Intelligence<br>2022–2026</p>
+          <p class="club-role">B.Eng. in Robotics Engineering · School of Artificial Intelligence</p>
+          <p>2022–2026. Core training in Linux, Python, C/C++, ROS, deep learning, and robotic manipulation.</p>
+        </article>
+        <article>
+          <h3>Academic service</h3>
+          <p class="about-name">CVPR 2027 Reviewer</p>
+          <p class="club-role">Conference Reviewer · OpenReview</p>
+          <p>Alongside accepted papers at ICLR 2027, ECCV 2026, and ICRA 2026, I have additional works currently under review at RSS 2027 and CVPR 2027.</p>
         </article>
         <article>
           <h3>Leadership</h3>
@@ -148,6 +187,7 @@
       </div>
       <div class="footer-links">
         <a href="mailto:1121167869@qq.com">1121167869@qq.com</a>
+        <a href="https://openreview.net/profile?id=~Jinbang_Guo2">OpenReview <span aria-hidden="true">↗</span></a>
         <a href="https://github.com/xiaobei13373">GitHub <span aria-hidden="true">↗</span></a>
       </div>
     </div>

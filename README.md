@@ -1,6 +1,6 @@
 # 郭金榜 · 具身智能与机器人
 
-双语个人作品集，介绍 Dexora（ICRA 2026）、LIBERO-Safety（ECCV 2026）、机器人项目与个人经历。
+双语个人主页，介绍 CausGround（ICLR 2027）、LIBERO-Safety（ECCV 2026）、Dexora（ICRA 2026）、机器人工程项目与个人经历。
 
 [中文版](https://xiaobei13373.github.io/) · [English version](https://xiaobei13373.github.io/en/)
 

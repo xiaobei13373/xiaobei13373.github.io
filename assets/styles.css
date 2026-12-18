@@ -247,13 +247,15 @@ html[lang="zh-CN"] .intro h1 { letter-spacing: -.055em; }
   overflow: hidden;
 }
 
+.research-card + .research-card { margin-top: 1rem; }
+
 .venue { color: var(--accent); }
 
 .research-card h3 {
   margin-block: .45rem .95rem;
-  font-size: clamp(3.2rem, 8vw, 6rem);
+  font-size: clamp(2.4rem, 6.2vw, 4.6rem);
   line-height: .95;
-  letter-spacing: -.075em;
+  letter-spacing: -.065em;
 }
 
 .research-subtitle {
